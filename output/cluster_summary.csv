@@ -1,10 +1,10 @@
 cluster,comments,share_pct,top_terms,dominant_rule_topic,dominant_topic_share_pct,actionable_pct,question_pct,positive_pct,negative_pct,roman_urdu_pct,videos,segment
-0,1068,5.36,"ha, ya, ma, sale, shop, kia, kis",Discount / sale,53.28,33.33,19.38,83.71,8.61,45.79,338,"Discount / sale: ha, ya"
-1,1815,9.1,"allah, masha, masha allah, mashallah, ameen, pak, sha",Fans / praise,50.36,7.05,1.49,34.21,2.31,50.69,323,"Fans / praise: allah, masha"
-2,2364,11.86,"nice, collection, beautiful, good, nice collection, sharing, nice video",Fans / praise,83.5,6.18,3.13,90.78,1.18,17.34,444,"Fans / praise: nice, collection"
-3,2942,14.76,"love, video, like, thanks, ur, number, best",Fans / praise,50.34,14.92,10.16,66.76,5.1,13.36,442,"Fans / praise: love, video"
-4,5370,26.94,"hy, shop, price, please, bhai, order, online",Availability / location,52.63,38.34,28.62,22.79,7.73,50.78,554,"Availability / location: hy, shop"
-5,1299,6.52,"sale, kb, kab, sale kb, tak, tk, gi",Discount / sale,85.22,90.53,40.42,20.32,7.78,60.82,309,"Discount / sale: sale, kb"
-6,1237,6.21,"plz, reply, bta, plz reply, tell, den, address",Availability / location,63.14,30.72,12.77,79.95,8.49,41.88,331,"Availability / location: plz, reply"
-7,3840,19.26,"suit, hn, kia, or, nhi, ni, mil",General conversation,65.16,19.84,14.01,18.83,13.8,55.47,499,"General conversation: suit, hn"
--1,2628,,"(emoji / 1-word comments, not clustered)",Other / general,,5.63,8.79,52.44,0.99,6.28,506,Emoji / very short reactions
+0,1084,5.41,"ha, ya, ma, sale, shop, kia, kis",Discount / sale,53.41,33.12,19.46,83.49,8.67,45.94,344,"Discount / sale: ha, ya"
+1,1762,8.79,"order, number, kya, ya, no, whatsapp, app",Purchase intent / contact,64.87,32.63,26.5,22.76,7.38,37.57,408,"Purchase intent / contact: order, number"
+2,1309,6.53,"sale, kb, kab, sale kb, tak, tk, gi",Discount / sale,85.03,90.53,40.11,20.24,7.56,60.58,318,"Discount / sale: sale, kb"
+3,3883,19.37,"hn, suit, bht, or, nhi, ni, jo",General conversation,64.85,18.36,12.83,20.29,10.17,58.2,501,"General conversation: hn, suit"
+4,6511,32.47,"beautiful, hy, collection, shop, good, price, bhai",Availability / location,43.99,29.75,19.31,36.52,8.34,42.53,588,"Availability / location: beautiful, hy"
+5,2131,10.63,"nice, allah, nice collection, collection, masha, masha allah, nice video",Fans / praise,73.96,6.66,2.58,73.3,1.97,35.71,377,"Fans / praise: nice, allah"
+6,1199,5.98,"plz, reply, bta, plz reply, tell, address, plz tell",Availability / location,62.3,31.28,13.18,83.15,7.34,42.12,333,"Availability / location: plz, reply"
+7,2171,10.83,"love, like, ur, great, vlog, thanks, amazing",Fans / praise,49.01,9.3,9.53,73.05,3.78,8.43,346,"Fans / praise: love, like"
+-1,2647,,"(emoji / 1-word comments, not clustered)",Other / general,,5.63,8.76,52.44,0.98,6.35,513,Emoji / very short reactions
