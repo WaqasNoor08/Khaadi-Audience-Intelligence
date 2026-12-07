@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "health": {
-  "comments": 23083,
-  "positive_pct": 45.4,
-  "negative_pct": 6.6,
+  "comments": 23350,
+  "positive_pct": 45.5,
+  "negative_pct": 6.5,
   "complaint_pct": 1.7,
   "score": 68.6
  },
  "health_label": "Healthy",
- "leads_total": 5514,
- "leads_hot": 1222,
+ "leads_total": 5567,
+ "leads_hot": 1225,
  "leads_shown": 500
 }

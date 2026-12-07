@@ -1,10 +1,10 @@
 cluster,comments,share_pct,top_terms,dominant_rule_topic,dominant_topic_share_pct,actionable_pct,question_pct,positive_pct,negative_pct,roman_urdu_pct,videos,segment
-0,1350,6.63,"sale, kb, kab, sale kb, tak, tk, gi",Discount / sale,85.93,91.19,38.37,26.0,7.48,54.74,321,"Discount / sale: sale, kb"
-1,4048,19.87,"suit, hn, or, ya, nhi, ni, nahi",Price inquiry,65.09,20.73,13.93,20.87,8.77,54.35,530,"Price inquiry: suit, hn"
-2,1075,5.28,"allah, masha, masha allah, ameen, pak, sha, sha allah",Fans / praise,47.81,9.3,2.14,41.12,3.63,62.14,230,"Fans / praise: allah, masha"
-3,3622,17.78,"beautiful, good, love, video, collection, like, thanks",Fans / praise,46.66,9.47,7.48,75.18,3.67,13.61,481,"Fans / praise: beautiful, good"
-4,1531,7.52,"plz, number, no, send, reply, bta, den",Purchase intent / contact,58.98,35.73,14.37,72.7,9.8,37.1,370,"Purchase intent / contact: plz, number"
-5,6578,32.29,"ha, shop, price, please, bhai, order, he",Availability / location,54.36,32.05,23.41,32.67,8.86,42.84,604,"Availability / location: ha, shop"
-6,895,4.39,"hy, sale, shop, ya, kia, kya, kahan hy",Discount / sale,48.72,37.21,25.25,21.12,12.85,98.21,320,"Discount / sale: hy, sale"
-7,1271,6.24,"nice, nice collection, collection, nice video, video, nice sharing, sharing",Fans / praise,90.4,6.92,2.91,97.72,1.1,16.99,364,"Fans / praise: nice, collection"
--1,2713,,"(emoji / 1-word comments, not clustered)",Other / general,,5.53,8.55,52.71,0.96,6.52,524,Emoji / very short reactions
+0,3986,19.36,"suit, hn, or, bht, nhi, ni, mil",Price inquiry,64.12,20.7,14.25,20.45,9.61,56.97,533,"Price inquiry: suit, hn"
+1,2705,13.14,"love, buy, like, great, ur, want, where",General conversation,56.52,11.57,12.83,59.89,3.77,8.43,425,"General conversation: love, buy"
+2,1084,5.26,"ha, ya, ma, sale, shop, kia, kis",Discount / sale,52.58,33.86,19.56,83.49,8.67,46.22,352,"Discount / sale: ha, ya"
+3,7886,38.3,"allah, beautiful, collection, hy, good, shop, price",Availability / location,43.09,27.81,18.87,37.85,7.56,46.09,634,"Availability / location: allah, beautiful"
+4,869,4.22,"bhai, faisal, faisal bhai, salam, assalam, alaikum, video",General conversation,62.49,19.79,6.56,28.54,8.4,50.98,138,"General conversation: bhai, faisal"
+5,1310,6.36,"nice, nice collection, collection, nice video, video, nice sharing, sharing",Fans / praise,90.31,7.1,2.9,97.71,1.07,18.55,370,"Fans / praise: nice, collection"
+6,1390,6.75,"plz, no, location, send, reply, bta, plz reply",Purchase intent / contact,63.09,31.44,12.88,72.66,10.14,39.64,356,"Purchase intent / contact: plz, no"
+7,1362,6.61,"sale, kb, kab, sale kb, tak, tk, gi",Discount / sale,85.83,91.12,38.69,22.47,7.2,59.03,325,"Discount / sale: sale, kb"
+-1,2758,,"(emoji / 1-word comments, not clustered)",Other / general,,5.47,8.48,52.79,0.94,6.6,536,Emoji / very short reactions
